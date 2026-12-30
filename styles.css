@@ -765,3 +765,11 @@ button {
     }
 
 }
+.price {
+    display: block;
+    margin-top: 12px;
+    color: #806344;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+}
